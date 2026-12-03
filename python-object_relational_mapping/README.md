@@ -1,0 +1,1 @@
+0-select_states.py:The goal is to understand how Python can interact with MySQL databases, retrieve data, and perform database operations.
