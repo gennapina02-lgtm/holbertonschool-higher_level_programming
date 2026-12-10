@@ -1,0 +1,1 @@
+Javascript warm up, witing code with javascript.
