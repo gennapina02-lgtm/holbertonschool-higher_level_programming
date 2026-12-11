@@ -24,3 +24,8 @@ Uses the JavaScript Fetch API to retrieve character information from the Star Wa
 The script uses Promises with .then() to convert the API response into JSON and retrieve the character's name.
 The character's name is displayed inside the HTML element with ID character using the textContent property.
 The .catch() method handles errors if the API request fails.
+File: 7-script.js
+Uses the JavaScript Fetch API to retrieve all Star Wars movies from the SWAPI API.
+The script uses Promises with .then() to convert the API response into JSON.
+It loops through the results array using forEach(), creates a new element for each movie, and displays the movie title inside the HTML <ul> element with ID list_movies.
+The .catch() method handles errors if the API request fails.
