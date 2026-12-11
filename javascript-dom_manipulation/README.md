@@ -12,3 +12,7 @@ File: 3-script.js
 Uses document.querySelector() and addEventListener() to detect clicks on the element with ID toggle_header.
 When its clicked the script toggles the header CSS class between red and green using classList.contains(), classList.remove(), and classList.add().
 The header always has exactly one of these two classes.
+File: 4-script.js
+Uses document.querySelector() and addEventListener() to detect clicks on the element with ID add_item.
+When clicked, the script creates a new <li> element containing the text Item using document.createElement() and textContent.
+The new list item is appended to the <ul> element with the class my_list using appendChild().
