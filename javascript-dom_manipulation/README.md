@@ -16,3 +16,6 @@ File: 4-script.js
 Uses document.querySelector() and addEventListener() to detect clicks on the element with ID add_item.
 When clicked, the script creates a new <li> element containing the text Item using document.createElement() and textContent.
 The new list item is appended to the <ul> element with the class my_list using appendChild().
+File: 5-script.js
+Uses document.querySelector() and addEventListener() to detect clicks on the element with ID update_header.
+When clicked, the script updates the text content of the HTML header element to New Header!!! using the textContent property.
