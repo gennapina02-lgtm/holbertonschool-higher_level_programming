@@ -14,8 +14,13 @@ When its clicked the script toggles the header CSS class between red and green u
 The header always has exactly one of these two classes.
 File: 4-script.js
 Uses document.querySelector() and addEventListener() to detect clicks on the element with ID add_item.
-When clicked, the script creates a new <li> element containing the text Item using document.createElement() and textContent.
+When clicked, the script creates a new element containing the text Item using document.createElement() and textContent.
 The new list item is appended to the <ul> element with the class my_list using appendChild().
 File: 5-script.js
 Uses document.querySelector() and addEventListener() to detect clicks on the element with ID update_header.
 When clicked, the script updates the text content of the HTML header element to New Header!!! using the textContent property.
+File: 6-script.js
+Uses the JavaScript Fetch API to retrieve character information from the Star Wars API (SWAPI).
+The script uses Promises with .then() to convert the API response into JSON and retrieve the character's name.
+The character's name is displayed inside the HTML element with ID character using the textContent property.
+The .catch() method handles errors if the API request fails.
