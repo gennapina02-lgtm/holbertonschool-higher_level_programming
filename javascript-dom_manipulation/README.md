@@ -29,3 +29,8 @@ Uses the JavaScript Fetch API to retrieve all Star Wars movies from the SWAPI AP
 The script uses Promises with .then() to convert the API response into JSON.
 It loops through the results array using forEach(), creates a new element for each movie, and displays the movie title inside the HTML <ul> element with ID list_movies.
 The .catch() method handles errors if the API request fails.
+File: 8-script.js
+Uses the JavaScript Fetch API to retrieve the French translation of "hello" from the HelloSalut API.
+The script uses DOMContentLoaded to ensure the HTML document is fully parsed before accessing the element with ID hello.
+Promises (.then()) are used to convert the API response into JSON and retrieve the hello value.
+The translated greeting is displayed using the textContent property. The .catch() method handles request errors.
